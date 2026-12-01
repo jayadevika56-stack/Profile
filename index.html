@@ -1,159 +1,43 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <title>R. Devika Portfolio</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Source+Sans+3:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Marcellus&display=swap">
 <style>
-/* Layout: sticky nav, then four desktop-style windows following the hand-drawn sketch */
-:root{--blue:#0b3d91;--navy:#072456;--sky:#eaf1fd;--line:#c9d8f3;--orange:#ff7a1a;--orange-ink:#a94300;--white:#fff;--ink:#14213d;--muted:#4a5875;
---head:"Sora",system-ui,sans-serif;--body:"Source Sans 3",system-ui,sans-serif;color-scheme:light}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--sky);color:var(--ink);font:1.08rem/1.6 var(--body)}
-.wrap{max-width:980px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--navy)}
-header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--navy);color:var(--white)}
-header .wrap{display:flex;flex-wrap:wrap;gap:4px 24px;align-items:center;justify-content:space-between;padding-block:12px}
-.brand{font:700 1.15rem var(--head)}.brand span{color:var(--orange)}
-nav{display:flex;flex-wrap:wrap;gap:4px}
-nav a{color:var(--white);text-decoration:none;padding:5px 11px;border-radius:5px;font-weight:600}
-nav a:hover{background:var(--orange);color:var(--navy)}
-a:focus-visible,button:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
-main.wrap{display:flex;flex-direction:column;gap:32px;padding-block:32px}
-.window{background:var(--white);border:2px solid var(--blue);border-radius:10px;overflow:hidden;box-shadow:7px 7px 0 var(--line);scroll-margin-top:110px}
-.bar{background:var(--blue);color:var(--white);display:flex;justify-content:space-between;align-items:center;gap:12px;padding:9px 16px;font:600 .95rem var(--head)}
-.controls{display:flex;gap:6px}
-.controls i{font-style:normal;width:22px;height:22px;display:grid;place-items:center;border:1.5px solid var(--white);border-radius:4px;font:700 .8rem/1 var(--body)}
-.controls i:last-child{background:var(--orange);border-color:var(--orange);color:var(--navy)}
-.pad{padding:clamp(20px,4.5vw,44px)}
-h1,h2,h3{font-family:var(--head);line-height:1.2;margin:0;text-wrap:balance;color:var(--navy)}
-h1{font-size:clamp(2.1rem,6.5vw,3.5rem);font-weight:800;letter-spacing:-.02em}
-h1 em{font-style:normal;color:var(--orange-ink)}
-h2{font-size:1.65rem;margin-bottom:20px}
-h2::after{content:"";display:block;width:52px;height:5px;background:var(--orange);margin-top:8px}
-h3{font-size:1.12rem}
-p{margin:0;max-width:65ch}
-.hero{display:grid;grid-template-columns:1fr 240px;gap:32px;align-items:center}
-.hero>div{min-width:0}
-.role{font:600 1.15rem var(--head);color:var(--blue);margin:12px 0 18px}
-.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
-.btn{display:inline-block;padding:11px 22px;border-radius:6px;font-weight:700;text-decoration:none;border:2px solid var(--blue);color:var(--blue)}
-.btn.main{background:var(--orange);border-color:var(--orange);color:var(--navy)}
-.btn:hover{background:var(--navy);border-color:var(--navy);color:var(--white)}
-.photo{aspect-ratio:4/5;width:100%;max-width:240px;justify-self:center;background:var(--blue);border-radius:8px;box-shadow:12px 12px 0 var(--orange);display:grid;place-items:center;overflow:hidden;color:var(--white);font:800 4.2rem var(--head)}
-.photo img{width:100%;height:100%;object-fit:cover}
-.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:40px;padding-top:28px;border-top:2px solid var(--line)}
-ul{margin:0;padding:0;list-style:none}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
-.chips li{background:var(--sky);border:1px solid var(--line);border-radius:5px;padding:3px 11px;font-weight:600;color:var(--navy)}
-.timeline{border-left:3px solid var(--line);display:flex;flex-direction:column;gap:24px;margin-left:7px}
-.timeline li{position:relative;padding-left:26px}
-.timeline li::before{content:"";position:absolute;left:-10px;top:5px;width:11px;height:11px;border-radius:50%;background:var(--white);border:3px solid var(--blue)}
-.timeline li.now::before{background:var(--orange);border-color:var(--orange)}
-.meta{color:var(--muted)}
-.tag{display:inline-block;background:var(--orange);color:var(--navy);font-weight:700;font-size:.85rem;border-radius:4px;padding:0 9px;margin-bottom:5px}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:22px}
-.project{border:1px solid var(--line);border-radius:8px;padding:24px;background:var(--sky);display:flex;flex-direction:column;gap:12px}
-.project .chips{margin-top:auto}.project .chips li{background:var(--white)}
-.extra{margin-top:36px}
-.extra li{margin-bottom:8px;padding-left:22px;position:relative}
-.extra li::before{content:"";position:absolute;left:0;top:.55em;width:9px;height:9px;background:var(--orange)}
-#contact{background:var(--navy);color:var(--white);border-color:var(--navy)}
-#contact h2{color:var(--white)}
-.contact{margin-top:24px}
-.contact>div{border:1px solid var(--blue);background:var(--blue);border-radius:8px;padding:18px;min-width:0}
-.contact small{display:block;color:var(--white);font-size:.95rem}
-.contact a.value{display:block;color:var(--white);font:600 1.05rem var(--head);overflow-wrap:anywhere;user-select:all;margin:3px 0 14px;text-decoration:none}
-button{font:700 .95rem var(--body);background:var(--orange);color:var(--navy);border:0;border-radius:5px;padding:7px 18px;cursor:pointer}
-footer{text-align:center;color:var(--muted);padding-bottom:28px}
-@media(max-width:700px){.hero,.two,.skills{grid-template-columns:1fr}.photo{max-width:200px;order:-1}.skills{gap:18px}}
+/* layout: wide numbered main column + narrow side column, as sketched */
+:root{--beige:#f1e7d3;--paper:#fbf6ea;--onion:#97505f;--blush:#ecd2cf;--olive:#555e2c;--ink:#2f2c20;color-scheme:light}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--beige);color:var(--ink);font:15.5px/1.6 Figtree,system-ui,sans-serif}
+.wrap{max-width:1140px;margin:auto;padding-block:28px 40px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:22px;align-items:start}
+.col{display:grid;gap:22px;min-width:0}
+.card{background:var(--paper);border:1px solid #d9cbb0;border-radius:6px 6px 28px 6px;padding:24px;min-width:0}
+h1,h2{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.15;margin:0}
+h2{font-size:1.5rem;color:var(--olive);margin-bottom:14px}h2::after{content:"";display:block;width:36px;height:3px;background:var(--onion);margin-top:8px}
+h3{font-size:1rem;margin:0;line-height:1.35}p{margin:0 0 10px}.card>:last-child{margin-bottom:0}a{color:inherit;overflow-wrap:anywhere}
+.hero{display:grid;grid-template-columns:180px minmax(0,1fr);gap:28px;align-items:center;background:var(--blush);border-color:#dbb5b3;padding:32px}
+.photo{aspect-ratio:4/5;border-radius:90px 90px 8px 8px;background:var(--olive);color:var(--paper);display:flex;flex-direction:column;align-items:center;justify-content:center;outline:2px solid var(--onion);outline-offset:6px}
+.photo span{font:3.2rem Marcellus,Georgia,serif}.photo img{width:100%;height:100%;object-fit:cover;border-radius:inherit}
+.kick{color:var(--onion);font-weight:600;margin:0}h1{font-size:clamp(2.4rem,6vw,3.6rem);color:var(--olive)}.role{font-weight:600;font-size:1.08rem}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.btn{display:inline-block;background:var(--onion);color:var(--paper);border:1.5px solid var(--onion);border-radius:99px;padding:8px 20px;font:600 .95rem Figtree,system-ui,sans-serif;text-decoration:none;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--onion)}.btn:hover{filter:brightness(1.1)}:focus-visible{outline:3px solid var(--onion);outline-offset:3px}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:20px;align-items:center}
+svg{width:100%;height:auto}.nh{font:600 14px Figtree,sans-serif;text-anchor:middle}.ni{font:13px Figtree,sans-serif;fill:var(--ink);text-anchor:middle}.nc{font:18px Marcellus,serif;fill:var(--paper);text-anchor:middle}
+dl{margin:0 0 14px}dt{font-weight:600;color:var(--onion)}dd{margin:0 0 8px}
+ol,ul{list-style:none;margin:0;padding:0}
+.time li{display:grid;grid-template-columns:100px minmax(0,1fr) auto;gap:14px;padding:14px 0;border-top:1px solid #d9cbb0}.time li:first-child{border:0;padding-top:0}
+.time p,.tiles p,.acts p{margin:0}.yr{color:var(--onion);font-weight:600}.time strong{color:var(--olive);font-size:1.15rem}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:18px}.chips li{background:var(--blush);border-radius:99px;padding:6px 16px;font-weight:500}
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.tiles div{background:var(--olive);color:var(--paper);border-radius:6px 6px 18px 6px;padding:14px 16px}
+.acts{display:grid;gap:14px}.acts li{background:var(--beige);border-radius:8px;padding:12px 16px}
+.todo{border:1.5px dashed var(--onion);border-radius:8px;padding:14px;margin:0}.todo b{display:block;color:var(--onion)}
+.cert svg{max-width:200px;justify-self:center}
+.dark{background:var(--olive);color:var(--paper);border-color:var(--olive)}.dark h2,.dark dt{color:var(--paper)}.dark h2::after{background:var(--blush)}.dark dt{opacity:.8}.dark .btn{background:var(--paper);color:var(--olive);border-color:var(--paper)}
+@media(max-width:860px){.wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:580px){.hero,.split{grid-template-columns:minmax(0,1fr)}.photo{width:160px;justify-self:center}.card,.hero{padding:20px}.tiles{grid-template-columns:minmax(0,1fr)}.time li{grid-template-columns:minmax(0,1fr) auto;gap:4px 12px}.yr{grid-column:1/-1}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
-
-</head>
-<body>
-<header><div class="wrap">
-  <div class="brand">R. Devika<span>.</span></div>
-  <nav aria-label="Sections"><a href="#home">Home</a><a href="#education">Education</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
-</div></header>
-
-<main class="wrap">
-<section class="window" id="home">
-  <div class="bar">Home page<span class="controls" aria-hidden="true"><i>–</i><i>□</i><i>×</i></span></div>
-  <div class="pad">
-    <div class="hero">
-      <div>
-        <h1>Hi, I am <em>Devika</em></h1>
-        <p class="role">Final-year MCA student · Aspiring Software Developer</p>
-        <p><strong>About me.</strong> I am a BCA graduate now pursuing my MCA, with project work in the MERN stack and Robotic Process Automation. I am a quick learner and a team player, looking for a software development role in an IT multinational where I can apply my skills and grow professionally.</p>
-        <div class="actions"><a class="btn main" href="#contact">Contact me</a><a class="btn" href="#projects">View my projects</a></div>
-      </div>
-      <!-- Add your photo: replace RD with <img src="photo.jpg" alt="R. Devika"> -->
-      <div class="photo">RD</div>
-    </div>
-    <div class="skills">
-      <div><h3>Technical skills</h3><ul class="chips"><li>MERN stack</li><li>RPA</li><li>HTML</li><li>CSS</li><li>WordPress</li></ul></div>
-      <div><h3>Tools</h3><ul class="chips"><li>Microsoft Office</li><li>Canva</li></ul></div>
-      <div><h3>Strengths</h3><ul class="chips"><li>Communication</li><li>Quick learner</li><li>Adaptability</li><li>Team player</li></ul></div>
-    </div>
-  </div>
-</section>
-
-<section class="window" id="education">
-  <div class="bar">Education<span class="controls" aria-hidden="true"><i>–</i><i>□</i><i>×</i></span></div>
-  <div class="pad">
-    <h2>Education</h2>
-    <ul class="timeline">
-      <li class="now"><span class="tag">Currently pursuing</span><h3>Master of Computer Applications (MCA)</h3><p class="meta">Final year</p></li>
-      <li><h3>Bachelor of Computer Applications (BCA)</h3><p class="meta">Jamal Mohamed College · 2022–2025</p></li>
-      <li><h3>SSLC</h3><p class="meta">Government Higher Secondary School, Avoor · 2022 · 72%</p></li>
-      <li><h3>HSC</h3><p class="meta">Government Higher Secondary School, Avoor · 2020 · 75%</p></li>
-    </ul>
-    <div class="two extra">
-      <div><h3>Activities</h3>
-        <ul style="margin-top:12px"><li>Active member of the Catering Committee for IT Connect, Jamal Mohamed College</li><li>Member of the National Cadet Corps (NCC) in college</li></ul></div>
-      <div><h3>Languages</h3><ul style="margin-top:12px"><li>English (written and spoken)</li><li>Tamil (written and spoken)</li></ul></div>
-    </div>
-  </div>
-</section>
-
-<section class="window" id="projects">
-  <div class="bar">Projects<span class="controls" aria-hidden="true"><i>–</i><i>□</i><i>×</i></span></div>
-  <div class="pad">
-    <h2>Projects</h2>
-    <div class="two">
-      <article class="project"><h3>MERN Stack Project</h3><p>Web application development with a JavaScript stack covering the database, server and user interface.</p><ul class="chips"><li>MongoDB</li><li>Express.js</li><li>React</li><li>Node.js</li></ul></article>
-      <article class="project"><h3>RPA Project</h3><p>Robotic Process Automation work focused on automating repetitive, rule-based tasks.</p><ul class="chips"><li>Process automation</li></ul></article>
-    </div>
-  </div>
-</section>
-
-<section class="window" id="contact">
-  <div class="bar">Contact<span class="controls" aria-hidden="true"><i>–</i><i>□</i><i>×</i></span></div>
-  <div class="pad">
-    <h2>Let's connect</h2>
-    <p>I am open to software development opportunities. Reach me by email or phone.</p>
-    <div class="two contact">
-      <div><small>Email</small><a class="value" href="mailto:jayadevika56@gmail.com">jayadevika56@gmail.com</a><button type="button" data-copy="jayadevika56@gmail.com">Copy email</button></div>
-      <div><small>Phone</small><a class="value" href="tel:+918838376215">+91 88383 76215</a><button type="button" data-copy="+918838376215">Copy number</button></div>
-    </div>
-  </div>
-</section>
-</main>
-<footer class="wrap">R. Devika · Pudukkottai, Tamil Nadu</footer>
-
-<script>
-document.querySelectorAll('[data-copy]').forEach(function(b){
-  var label=b.textContent;
-  b.addEventListener('click',function(){
-    function fallback(){var r=document.createRange();r.selectNodeContents(b.parentNode.querySelector('.value'));var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Selected, now copy it';}
-    if(!navigator.clipboard){fallback();return;}
-    navigator.clipboard.writeText(b.dataset.copy).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent=label},1800)},fallback);
-  });
-});
-</script>
-</body>
-</html>
+<main class="wrap"><div class="col"><section class="card hero" id="about"><div class="photo" role="img" aria-label="Photo of R. Devika to be added"><span>RD</span><small>Photo</small></div>
+<div><p class="kick">About me</p><h1>R. Devika</h1><p class="role">Final-year MCA student &middot; Aspiring Software Developer</p>
+<p>I am an MCA student with a BCA background, building on my knowledge of HTML, CSS and WordPress. I learn quickly, adapt well and enjoy working in a team. I am looking for a software developer role in an IT multinational where I can apply my skills and grow professionally.</p>
+<p class="actions"><a class="btn" href="#contact">Contact me</a><a class="btn ghost" href="#education">View education</a></p></div></section><section class="card " id="skills"><h2>Skills</h2><div class="split"><div><p>A snapshot of what I bring to a development team.</p><dl><dt>Build</dt><dd>Web pages and WordPress sites</dd><dt>Present</dt><dd>Documents and visuals with Microsoft Office and Canva</dd><dt>Collaborate</dt><dd>Clear communication in English and Tamil</dd></dl></div><svg viewBox="0 0 360 300" role="img" aria-label="Skill map: web, productivity, communication and teamwork"><path d="M180 150 Q73.0 150 73.0 86" fill="none" stroke="var(--olive)" stroke-width="1.5"/><rect x="4" y="8" width="138" height="78" rx="14" fill="var(--paper)" stroke="var(--olive)" stroke-width="1.5"/><text x="73.0" y="33" class="nh" fill="var(--olive)">Web</text><text x="73.0" y="55" class="ni">HTML &amp; CSS</text><text x="73.0" y="74" class="ni">WordPress</text><path d="M180 150 Q287.0 150 287.0 86" fill="none" stroke="var(--onion)" stroke-width="1.5"/><rect x="218" y="8" width="138" height="78" rx="14" fill="var(--paper)" stroke="var(--onion)" stroke-width="1.5"/><text x="287.0" y="33" class="nh" fill="var(--onion)">Productivity</text><text x="287.0" y="55" class="ni">Microsoft Office</text><text x="287.0" y="74" class="ni">Canva</text><path d="M180 150 Q73.0 150 73.0 214" fill="none" stroke="var(--onion)" stroke-width="1.5"/><rect x="4" y="214" width="138" height="78" rx="14" fill="var(--paper)" stroke="var(--onion)" stroke-width="1.5"/><text x="73.0" y="239" class="nh" fill="var(--onion)">Communication</text><text x="73.0" y="261" class="ni">English</text><text x="73.0" y="280" class="ni">Tamil</text><path d="M180 150 Q287.0 150 287.0 214" fill="none" stroke="var(--olive)" stroke-width="1.5"/><rect x="218" y="214" width="138" height="78" rx="14" fill="var(--paper)" stroke="var(--olive)" stroke-width="1.5"/><text x="287.0" y="239" class="nh" fill="var(--olive)">Teamwork</text><text x="287.0" y="261" class="ni">Team player</text><text x="287.0" y="280" class="ni">Adaptable</text><circle cx="180" cy="150" r="42" fill="var(--olive)"/><text x="180" y="155" class="nc">Skills</text></svg></div></section><section class="card " id="education"><h2>Academic details</h2><ol class="time"><li><span class="yr">Final year</span><div><h3>Master of Computer Applications (MCA)</h3><p><em>College name to be added</em></p></div></li><li><span class="yr">2022&ndash;2025</span><div><h3>Bachelor of Computer Applications (BCA)</h3><p>Jamal Mohamed College</p></div></li><li><span class="yr">2022</span><div><h3>SSLC</h3><p>Government Higher Secondary School, Avoor</p></div><strong>72%</strong></li><li><span class="yr">2020</span><div><h3>HSC</h3><p>Government Higher Secondary School, Avoor</p></div><strong>75%</strong></li></ol></section><section class="card " id=""><h2>Soft skills</h2><ul class="chips "><li>Communication</li><li>Quick learner</li><li>Adaptability</li><li>Team player</li></ul><h3>Languages</h3><p>English and Tamil, written and spoken</p></section><section class="card " id=""><h2>Technical skills</h2><div class="tiles"><div><h3>HTML &amp; CSS</h3><p>Web page structure and styling</p></div><div><h3>WordPress</h3><p>Website creation and content</p></div><div><h3>Microsoft Office</h3><p>Documents and productivity</p></div><div><h3>Canva</h3><p>Visual design</p></div></div></section><section class="card " id=""><h2>Experience &amp; activities</h2><ul class="acts"><li><h3>Catering Committee, IT Connect</h3><p>Active member, Jamal Mohamed College</p></li><li><h3>National Cadet Corps (NCC)</h3><p>College NCC member</p></li></ul></section><section class="card " id=""><h2>Certifications</h2><div class="split cert"><p class="todo"><b>To be added</b>Course name, issuing organisation and year.</p><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="8" y="6" width="144" height="90" rx="8" fill="var(--paper)" stroke="var(--olive)" stroke-width="2"/><path d="M34 30H126M46 46H114M56 60H104" stroke="var(--onion)" stroke-width="3" stroke-linecap="round"/><path d="M108 82l-6 30 14-9 14 9-6-30" fill="var(--olive)"/><circle cx="116" cy="82" r="14" fill="var(--onion)"/></svg></div></section></div><aside class="col"><section class="card " id="internship"><h2>Internship</h2><p class="todo"><b>To be added</b>Company, role, duration and what you built.</p></section><section class="card " id=""><h2>Workshops</h2><p class="todo"><b>To be added</b>Workshop topic, organiser and date.</p></section><section class="card " id=""><h2>Hobbies</h2><p class="todo"><b>To be added</b>Two or three genuine interests.</p></section><section class="card dark" id="contact"><h2>Contact</h2><dl><dt>Email</dt><dd><a href="mailto:jayadevika56@gmail.com">jayadevika56@gmail.com</a></dd><dt>Phone</dt><dd><a href="tel:+918838376215">+91 88383 76215</a></dd><dt>Location</dt><dd>Avoor, Pudukkottai district, Tamil Nadu</dd></dl><button class="btn" id="copy" type="button">Copy email</button></section></aside></main><script>document.getElementById("copy").onclick=function(){var b=this,e="jayadevika56@gmail.com";function f(){var r=document.createRange();r.selectNodeContents(document.querySelector('a[href^="mailto"]'));var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent="Email selected"}navigator.clipboard?navigator.clipboard.writeText(e).then(function(){b.textContent="Email copied"},f):f()}</script>
+</body></html>
